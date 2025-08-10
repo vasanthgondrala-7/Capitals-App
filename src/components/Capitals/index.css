@@ -1,0 +1,69 @@
+.container {
+  background-color: #93c5fd;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.country-con {
+  background-color: #f8fafc;
+  background-size: cover;
+  width: 70vw;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.heading {
+  font-family: 'roboto';
+  font-size: 50px;
+  font-weight: 500;
+  color: #1e293b;
+  margin-bottom: 5px;
+  margin-left: 10px;
+}
+
+.option-con {
+  display: flex;
+  flex-direction: row;
+}
+
+.select-con {
+  border: 2px solid #cbd2d9;
+  height: 5vh;
+  width: 22vw;
+  margin-left: 5px;
+  margin-right: 15px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.option {
+  font-family: 'roboto';
+  font-size: 30px;
+  font-weight: 500;
+  color: #000000;
+  padding: 5px;
+}
+
+.caption {
+  font-family: 'roboto';
+  font-size: 30px;
+  font-weight: 500;
+  color: #323f4b;
+}
+
+.capital-name {
+  font-family: 'roboto';
+  font-size: 30px;
+  font-weight: 500;
+  color: #1e293b;
+  margin: 10px;
+}
